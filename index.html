@@ -1,0 +1,139 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACK CROWN — Барбершоп</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E👑%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="#">♛ BLACK CROWN</a>
+
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#masters">Мастера</a>
+        <a href="#booking">Запись</a>
+    </nav>
+</header>
+
+
+    <main>
+        <section class="hero">
+            <span class="subtitle">ПРЕМИАЛЬНЫЙ БАРБЕРШОП</span>
+            <h1>Твой стиль.<br>Твои правила.</h1>
+            <p>Мужские стрижки. Оформление бороды.
+                Безупречный стиль.</p>
+            <a class="btn" href="#booking">Записаться</a>
+        </section>
+
+        <section id="services">
+            <h2>Наши услуги</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Мужская стрижка</h3>
+                    <p>Индивидуальный подбор стиля</p>
+                    <strong>1 500 ₽</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Оформление бороды</h3>
+                    <p>Чёткие линии и идеальная форма</p>
+                    <strong>800 ₽</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Королевский комплекс</h3>
+                    <p>Стрижка и оформление бороды</p>
+                    <strong>2 000 ₽</strong>
+                </article>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>Больше, чем барбершоп</h2>
+            <p>BLACK CROWN — пространство мужского стиля,
+                внимания к деталям и индивидуального подхода.</p>
+        </section>
+
+        <section id="masters">
+    <span class="subtitle">КОМАНДА BLACK CROWN</span>
+    <h2>Наши мастера</h2>
+
+    <div class="masters-grid">
+        <article class="master">
+            <img src="images/master1.jpg" alt="Барбер Адам" loading="lazy">
+            <h3>Адам</h3>
+            <p>Топ-барбер</p>
+        </article>
+
+        <article class="master">
+            <img src="images/master2.jpg" alt="Барбер Мансур" loading="lazy">
+            <h3>Мансур</h3>
+            <p>Барбер-стилист</p>
+        </article>
+
+        <article class="master">
+            <img src="images/master3.jpg" alt="Барбер Магомед" loading="lazy">
+            <h3>Магомед</h3>
+            <p>Мастер бороды</p>
+        </article>
+    </div>
+    <p>Вымышленные специалисты. Фото для демонстрации дизайна.</p>
+</section>
+<section id="gallery">
+    <span class="subtitle">СТИЛЬ В КАЖДОЙ ДЕТАЛИ</span>
+    <h2>Галерея стрижек</h2>
+
+    <div class="gallery-grid">
+        <button class="gallery-item" type="button">
+            <img src="images/haircut1.jpg" alt="Мужская стрижка" loading="lazy">
+            <span>01 — FADE</span>
+        </button>
+
+        <button class="gallery-item" type="button">
+            <img src="images/haircut2.jpg" alt="Современная стрижка" loading="lazy">
+            <span>02 — CROP</span>
+        </button>
+
+        <button class="gallery-item" type="button">
+            <img src="images/haircut3.jpg" alt="Классическая стрижка" loading="lazy">
+            <span>03 — CLASSIC</span>
+        </button>
+    </div>
+
+    <dialog id="lightbox">
+        <button id="closeLightbox" aria-label="Закрыть">×</button>
+        <img id="lightboxImage" alt="">
+    </dialog>
+</section>
+<section id="booking">
+            <h2>Онлайн-запись</h2>
+            <form id="bookingForm">
+                <select aria-label="Выберите услугу" required>
+                    <option value="">Выберите услугу</option>
+                    <option>Мужская стрижка</option>
+                    <option>Оформление бороды</option>
+                    <option>Королевский комплекс</option>
+                </select>
+                <input type="date" id="date"
+                    aria-label="Дата посещения" required>
+                <button class="btn" type="submit">
+                    Записаться
+                </button>
+            </form>
+            <p id="message" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        BLACK CROWN © 2026 | Демонстрационный проект
+    </footer>
+
+</body>
+</html>
